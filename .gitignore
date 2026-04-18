@@ -1,0 +1,68 @@
+# ============
+# Docker
+# ============
+*.log
+*.swp
+.docker/
+docker-compose.override.yml
+docker-compose.local.yml
+docker-compose.*.override.yml
+*.docker-pid
+*.docker-sock
+
+# ============
+# Environment Files (SECRETS!)
+# ============
+.env
+.env.local
+.env.*.local
+*.env
+!*.env.example
+!*.env.template
+
+# ============
+# Local Configs
+# ============
+*.local
+*.override
+*.backup
+*.bak
+*.tmp
+
+# ============
+# IDE/Editor
+# ============
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+.DS_Store
+Thumbs.db
+
+# ============
+# Logs & Temp
+# ============
+*.log
+/logs/
+/tmp/
+/temp/
+*.cache
+*.pid
+
+# ============
+# OS-Specific
+# ============
+# Linux/Mac
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============
+# Dependency Directories
+# ============
+node_modules/
+vendor/
